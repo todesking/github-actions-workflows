@@ -41,7 +41,7 @@ jobs:
 
       # Third-party actions are pinned to a commit SHA; Dependabot keeps
       # the pin and the version comment in sync.
-      - uses: dtolnay/rust-toolchain@stable
+      - uses: dtolnay/rust-toolchain@master
         with:
           # Required when pinned to a SHA: the toolchain can no longer be
           # inferred from the ref name.
